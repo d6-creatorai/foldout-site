@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foldout: paper animation, made with Claude</title>
+<meta name="description" content="A skill for Claude Code that turns your voiceover into paper cutout animation. No Higgsfield, no video credits, runs on Claude Sonnet.">
+<meta property="og:title" content="Foldout: paper animation, made with Claude">
+<meta property="og:description" content="Your voiceover in, paper cutout scenes out. No Higgsfield, no video credits. Runs on Claude Sonnet.">
+<meta property="og:image" content="media/vietnam.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfdccd">
+<link rel="icon" href="img/donut.webp"><link rel="preload" href="fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="stage" id="top">
+  <nav aria-label="Main"><a class="logo" href="#top">Foldout</a><a class="opt" href="#films">Films</a><a class="opt" href="#nohf">No Higgsfield</a><a class="opt" href="#how">How it works</a><a class="opt" href="#kit">What's inside</a><a href="#buy">Pricing</a></nav>
+  <div class="pitch">
+    <h1>You write the script. Claude cuts the paper.</h1>
+    <p>Foldout is a skill for Claude Code. Give it a voiceover and it builds paper cutout scenes that move on your words.</p>
+    <ul class="stamps" aria-label="Why it costs less"><li>No Higgsfield</li><li>No video credits</li><li>Runs on Claude Sonnet</li><li>Free updates</li></ul>
+    <div class="acts"><button class="btn" data-buy>Get the skill</button><a class="plain" href="#films">Watch the films</a></div>
+  </div>
+  <div class="set" aria-hidden="true">
+    <div class="window"><i><img src="img/gah_clouds.webp" alt=""></i><i><img src="img/gah_clouds.webp" alt=""></i></div>
+    <div class="actor"><img src="img/hero_proud.webp" alt=""><img src="img/hero_sleepy.webp" alt=""><img src="img/hero_gloves.webp" alt=""><img src="img/hero_win.webp" alt=""></div>
+  </div>
+  <img class="food" id="f-fries" src="img/fries.webp" alt="" style="--l:59%;--w:7.4%">
+  <img class="food" id="f-cup" src="img/cup.webp" alt="" style="--l:87%;--w:5.8%">
+  <img class="food" id="f-burger" src="img/burger.webp" alt="" style="--l:65%;--w:10.5%">
+  <img class="food" id="f-pizza" src="img/pizza.webp" alt="" style="--l:78%;--w:8.6%">
+  <img class="food" id="f-donut" src="img/donut.webp" alt="" style="--l:52%;--w:7.6%">
+  <img class="food" id="f-bag" src="img/bag.webp" alt="" style="--l:51%;--w:13%">
+  <div class="deck"><div class="tl">
+    <button class="play" aria-label="Pause the scene"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg></button>
+    <div class="rail"><div class="segs"><p>Monday I quit sugar.</p><p>Tuesday sugar moved in.</p><p>By Friday we were fighting.</p><p>Sunday I bought vegetables.</p></div>
+    <input type="range" min="0" max="1000" value="0" aria-label="Drag through the scene"></div>
+  </div></div>
+</header>
+<main>
+<section class="sheet" id="films" style="--bg:var(--sheet)"><div class="wrap">
+  <h2>Fourteen scenes, one box of paper</h2>
+  <p class="lead">Every clip below is cut straight from a finished long film on our channel. No video generator touched them: only still pieces, moved in code.</p>
+  <div class="work">
+    <figure class="big"><button class="clip r169"><video src="media/vietnam.mp4" poster="media/vietnam.jpg" muted loop playsinline preload="metadata"></video></button><figcaption>Vietnam in fifteen seconds: palms, a helicopter, a market, then one soldier in five turns red<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/joseph.mp4" poster="media/joseph.jpg" muted loop playsinline preload="none"></video></button><figcaption>Joseph sweeps the palace while the sun turns into the moon<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/night.mp4" poster="media/night.jpg" muted loop playsinline preload="none"></video></button><figcaption>A city at night, a flight through one window, a boy and his phone<span>hijacked, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/rooms.mp4" poster="media/rooms.jpg" muted loop playsinline preload="none"></video></button><figcaption>Same men, new room: the war fades out of one frame, the soldier stays in the other<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/monkey2.mp4" poster="media/monkey2.jpg" muted loop playsinline preload="none"></video></button><figcaption>The monkey in your brain wants the burger, the photo and the phone, right now<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/counter.mp4" poster="media/counter.jpg" muted loop playsinline preload="none"></video></button><figcaption>Scrolling counted like coins: 3 226, then 10 898<span>hijacked, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/flight.mp4" poster="media/flight.jpg" muted loop playsinline preload="none"></video></button><figcaption>A drug test, a cargo plane and the long flight home<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/scales.mp4" poster="media/scales.jpg" muted loop playsinline preload="none"></video></button><figcaption>Seven days of holding back against one big hit of pleasure<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/soldiers.mp4" poster="media/soldiers.jpg" muted loop playsinline preload="none"></video></button><figcaption>Five percent went back: a statistic turned into a row of people<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/garment.mp4" poster="media/garment.jpg" muted loop playsinline preload="none"></video></button><figcaption>He left his coat in her hand, and ran<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/dopamine.mp4" poster="media/dopamine.jpg" muted loop playsinline preload="none"></video></button><figcaption>A coin machine inside the head pays out in dopamine<span>hijacked, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/tv80.mp4" poster="media/tv80.jpg" muted loop playsinline preload="none"></video></button><figcaption>A 1980s study drawn as people, TV sets and growing bars<span>hijacked, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/whitebear.mp4" poster="media/whitebear.jpg" muted loop playsinline preload="none"></video></button><figcaption>Don't think about a white bear. Too late.<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/pager.mp4" poster="media/pager.jpg" muted loop playsinline preload="none"></video></button><figcaption>Two hundred people, a pager, and the cravings they fought less often<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><button class="clip r169"><video src="media/monkey.mp4" poster="media/monkey.jpg" muted loop playsinline preload="none"></video></button><figcaption>A monkey on a heap of bananas next to an open door<span>Willpower, YouTube film, 16:9</span></figcaption></figure>
+    <figure><div class="stat r169"><div><b>0</b>video generations behind the clips on this page. Only still pieces, animated in code.</div></div></figure>
+  </div>
+</div></section>
+
+<section class="sheet" id="nohf" style="--bg:var(--graphite);--fg:#fff"><div class="wrap">
+  <h2>No Higgsfield. No video credits. Runs on Sonnet.</h2>
+  <p class="lead">Most AI video work runs through Higgsfield or a tool like it: a monthly plan, credits for every second, and a full re-roll when one detail is wrong. Foldout never generates video. Claude writes the scene as code, and every build step runs on Claude Sonnet, so you don't need the top model or a second subscription.</p>
+  <div class="proof">
+    <div><b>$0</b><span>per second of video. Nothing is rendered by a paid generator.</span></div>
+    <div><b>Sonnet</b><span>builds, checks and renders every scene. The top model is optional.</span></div>
+    <div><b>1</b><span>moment re-rendered when something is wrong, not the whole film.</span></div>
+  </div>
+  <div class="vs">
+    <div class="col bad"><h3>A video generator</h3><ul><li>A monthly plan plus credits for every second</li><li>One wrong detail means a new roll of the whole clip</li><li>Captions come out garbled</li><li>The hero's face drifts from shot to shot</li></ul></div>
+    <div class="col good"><h3>Foldout</h3><ul><li>A few dozen still pieces, then the scene is code</li><li>A fix re-renders only the moment that was wrong</li><li>Every word is real text, spelled as written</li><li>One hero, a bank of poses, the same face in every scene</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sheet b" id="craft" style="--bg:var(--sheet)"><div class="wrap">
+  <h2>Look closer: why these scenes work</h2>
+  <p class="lead">The skill doesn't just move pictures around. It follows rules about color, light and timing that we learned film by film. Here is what's going on in four of the scenes above.</p>
+  <div class="craft">
+    <article><button class="clip r169"><video src="media/vietnam.mp4" poster="media/vietnam.jpg" muted loop playsinline preload="none"></video></button>
+      <h3>Vietnam</h3><div class="pal" aria-label="Palette"><i style="--c:#cec998"></i><i style="--c:#ebeacb"></i><i style="--c:#8e8160"></i><i style="--c:#4a4a36"></i><i style="--c:#a12e2e"></i></div>
+      <dl><div><dt>Color</dt><dd>Sand and olive, the hills in three layers of haze. The only strong color is the red soldier, so you know who the story is about before anyone says it.</dd></div>
+      <div><dt>The hard part</dt><dd>A whole world appears in fifteen seconds without feeling busy: palms, tent, helicopter, stalls, soldiers, each one on its word.</dd></div></dl></article>
+    <article><button class="clip r169"><video src="media/joseph.mp4" poster="media/joseph.jpg" muted loop playsinline preload="none"></video></button>
+      <h3>Joseph in Egypt</h3><div class="pal" aria-label="Palette"><i style="--c:#e5ede5"></i><i style="--c:#f0d4a5"></i><i style="--c:#937d67"></i><i style="--c:#1b1610"></i><i style="--c:#d0842d"></i></div>
+      <dl><div><dt>Color</dt><dd>A pale sky and a sandy palace keep the back quiet. The black dress with its gold collar is the darkest and richest thing in the frame.</dd></div>
+      <div><dt>The hard part</dt><dd>Time passes inside one shot: the sun sets, the moon comes up, and Joseph keeps sweeping.</dd></div></dl></article>
+    <article><button class="clip r169"><video src="media/night.mp4" poster="media/night.jpg" muted loop playsinline preload="none"></video></button>
+      <h3>The night hook</h3><div class="pal" aria-label="Palette"><i style="--c:#001e48"></i><i style="--c:#122e46"></i><i style="--c:#4c5457"></i><i style="--c:#d08529"></i><i style="--c:#e8b43a"></i></div>
+      <dl><div><dt>Color</dt><dd>Almost one color, deep night blue. One warm lamp and one gold coin pull the eye exactly where the voice is. On dark ground, accent words turn yellow, never red.</dd></div>
+      <div><dt>The hard part</dt><dd>The camera flies from the street through a window into the room without a cut.</dd></div></dl></article>
+    <article><button class="clip r169"><video src="media/rooms.mp4" poster="media/rooms.jpg" muted loop playsinline preload="none"></video></button>
+      <h3>They changed rooms</h3><div class="pal" aria-label="Palette"><i style="--c:#fffeeb"></i><i style="--c:#e0ede1"></i><i style="--c:#ab9b73"></i><i style="--c:#b68746"></i><i style="--c:#634a1f"></i></div>
+      <dl><div><dt>Color</dt><dd>Warm sand on the left, cool living room on the right: the light itself says "there" and "here". Labels stay cream so they never fight the picture.</dd></div>
+      <div><dt>The hard part</dt><dd>The whole idea of the film in one frame. Things fade out one per word while the other room stays untouched.</dd></div></dl></article>
+  </div>
+</div></section>
+
+<section class="sheet" id="how" style="--bg:var(--ticket)"><div class="wrap">
+  <h2>Approve the rough cut before anyone paints a piece</h2>
+  <p class="lead">The skill blocks every shot with plain shapes first. You watch the move, change it while it's cheap, then order the artwork. Drag to compare the rough cut with the finished scene.</p>
+  <div class="wipe"><video src="media/hookdone.mp4" poster="media/hookdone.jpg" muted loop playsinline preload="none"></video><video class="top" src="media/hookgray.mp4" poster="media/hookgray.jpg" muted loop playsinline preload="none"></video><div class="bar"></div><input type="range" min="0" max="100" value="50" aria-label="Compare the rough cut with the finished scene"></div>
+  <div class="ends"><span>Rough cut</span><button data-wipe>Pause</button><span>Finished scene</span></div>
+  <ol class="steps">
+    <li><b>Script</b>Paste the script and the voiceover. The skill times every word and plans a picture for each phrase.</li>
+    <li><b>Blocking</b>You get a rough video with shapes for actors. Say yes, or say what's wrong.</li>
+    <li><b>Pieces</b>It writes the image prompts. You generate them, it cuts them out and names them.</li>
+    <li><b>Scene</b>It builds the animation, inspects it, and shows you a sheet of frames before rendering.</li>
+  </ol>
+</div></section>
+
+<section class="sheet b" id="checks" style="--bg:var(--graphite);--fg:#fff"><div class="wrap">
+  <h2>It inspects its own work before you see it</h2>
+  <p class="lead">More than twenty checks run on every scene. One failure and the scene goes back to the table. Try breaking this one.</p>
+  <div class="lab">
+    <div class="bench" role="img" aria-label="A paper scene with a man holding a clipboard beside a donut"><div class="floor"></div><div class="cap">He counts every donut.</div><img class="prop" src="img/donut.webp" alt=""><img class="who" src="img/admin.webp" alt=""></div>
+    <div><fieldset><legend>Break the scene</legend>
+      <label><input type="checkbox" value="1"><div><b>Fade the caption</b><span>Every word needs 4.5:1 contrast with what's behind it.</span></div></label>
+      <label><input type="checkbox" value="2"><div><b>Lift him off the floor</b><span>Nobody floats. Feet touch ground in every frame.</span></div></label>
+      <label><input type="checkbox" value="3"><div><b>Leave a white edge</b><span>A cutout with any fringe gets cut again.</span></div></label>
+    </fieldset><div class="verdict" role="status">Passed. This scene can be shown.</div></div>
+  </div>
+  <ul class="others"><li>Something moves in every half second</li><li>At least four entrances in the first three seconds</li><li>The hero stands out from the wall in light and dark</li><li>Furniture sits on the floor and nothing blocks it</li><li>Captions stay large enough to read on a phone</li><li>Colors stay calm enough for the hero to lead</li><li>No empty or cluttered frames</li><li>Flat paper never pretends to be 3D</li><li>Your past corrections are read before each build</li></ul>
+</div></section>
+
+<section class="sheet" id="kit" style="--bg:var(--lagoon)"><div class="wrap kit">
+  <div class="pic"><h2>What's in the folder</h2><img src="img/folder.webp" alt="A blue cardboard folder, open, with a blank sheet inside" loading="lazy" width="878" height="588"></div>
+  <dl>
+    <div><dt>Scene types</dt><dd>24 shot recipes, from a growing chart to a full paper room, with rules for when to use each.</dd></div>
+    <div><dt>Motion bank</dt><dd>Entrances, camera moves and transitions, written for GSAP and tuned to speech.</dd></div>
+    <div><dt>Prompts</dt><dd>A style guide that keeps every generated piece in one palette and one hand.</dd></div>
+    <div><dt>Cutting</dt><dd>Scripts that lift pieces off green, clean the edges and check the result.</dd></div>
+    <div><dt>Inspection</dt><dd>The checks above, plus a correction book that grows with your notes.</dd></div>
+    <div><dt>Sound</dt><dd>A cue sheet for every movement, so you know where each effect lands.</dd></div>
+    <div><dt>Model</dt><dd>Written and tested for Claude Sonnet. Every step runs on it, so an everyday plan is enough.</dd></div>
+    <div><dt>Updates</dt><dd>The skill is improved all the time, film by film. You get every new version free, through the same download link.</dd></div>
+    <div><dt>Formats</dt><dd>16:9, 9:16 and 4:3. Renders as video, or with transparency to lay over your footage.</dd></div>
+  </dl>
+</div></section>
+
+<section class="sheet b" id="buy" style="--bg:var(--brick);--fg:#fff"><div class="wrap buy">
+  <div><h2>Buy the skill once. Make films for as long as you like.</h2>
+    <p class="lead">You keep the files. Change the rules, the style and the palette until it's yours. No video subscription to keep paying.</p>
+    <p class="upd-note"><b>The skill keeps growing.</b> We use it on our own films every week and fold each lesson back in: new scene types, new checks, better prompts. Every update is yours at no extra cost.</p>
+    <div class="alt"><b>Rather have it made for you?</b><p>Send a script and get a finished scene in this style. <button class="plain" data-buy>Ask for a quote</button></p></div></div>
+  <div class="tag"><div class="price">$49<sup>.99</sup></div><p class="once">One payment. No subscription.</p><ul><li>The complete skill for Claude Code</li><li>All 24 scene types and the motion bank</li><li>One finished scene, source included, to take apart</li><li>Setup guide in plain English</li><li>Runs on Claude Sonnet, no Higgsfield</li><li><b>Free updates for life:</b> every new version of the skill</li></ul><button class="btn" data-buy>Get the skill</button><small>Claude Code and an image generator are not included. Digital product, delivered instantly; all sales are final. <a href="refunds.html">Refund policy</a>.</small></div>
+</div></section>
+
+<section class="sheet" style="--bg:var(--sheet)"><div class="wrap faq"><h2>Before you buy</h2><div>
+  <details open><summary>Do I need to know how to animate?</summary><p>No. You need a script and an opinion. You read a plan, watch a draft and say what to change.</p></details>
+  <details><summary>Do I need Higgsfield or another video generator?</summary><p>No. Foldout makes still pieces and animates them in code, so there is nothing to pay for per second and nothing to re-roll. You only need an image generator for the pieces.</p></details>
+  <details><summary>Do I need the most expensive Claude model?</summary><p>No. The skill was written and tested on Claude Sonnet, and every step runs on it: planning help, building, checking and rendering. You can use a bigger model if you have one, but you don't have to.</p></details>
+  <details><summary>What else do I need?</summary><p>Access to Claude Code, an image generator for the pieces, and your own recorded voice. The prompts were tuned on Nano Banana and can be adapted to others.</p></details>
+  <details><summary>Does one prompt make the whole film?</summary><p>No. Good scenes take a few rounds: plan, draft, pieces, build. The skill does the work in each round and stops for your answer.</p></details>
+  <details><summary>Can I use my own character?</summary><p>Yes. Make a set of poses once and the skill reuses them, swapping poses on the beat of your speech.</p></details>
+  <details><summary>What do I get out of it?</summary><p>A scene in HTML that you can edit, and a video file rendered from it. For overlays it exports ProRes 4444 with transparency.</p></details>
+  <details><summary>Can I use the films commercially?</summary><p>Yes. Everything you make with the skill is yours: post it, monetize it, use it for clients. What you can't do is resell or share the skill itself. <a href="terms.html">Full terms</a>.</p></details>
+  <details><summary>How do I get the skill after paying?</summary><p>Right after checkout you get a download link by email. Unzip it into your project and follow the setup guide; most people are making their first scene within an hour.</p></details>
+  <details><summary>Can I get a refund?</summary><p>No. Foldout is a digital product you download straight away, so all sales are final. Watch the films and read this page before you buy. If the download is broken or you were charged twice, write to us and we'll fix it. <a href="refunds.html">Refund policy</a>.</p></details>
+  <details><summary>Do I get updates?</summary><p>Yes, for life. We keep improving the skill on our own films: new scene types, new checks, better prompts, fixes. Each new version comes to you through the same download link, and we email you when one is out. No subscription, no upgrade fee.</p></details>
+  <details><summary>Does it work on Windows and Mac?</summary><p>Yes. It runs wherever Claude Code runs. Rendering uses free tools (Node.js and FFmpeg), and the setup guide shows how to install them.</p></details>
+  <details><summary>Do I need to write code?</summary><p>No. Claude writes and fixes the code. You read plans, look at frames and say what to change, in plain words.</p></details>
+</div></div></section>
+</main>
+<footer class="sheet end" style="--bg:var(--wall)"><div class="wrap"><h2>Your next script is already a paper scene</h2><p class="endnote">No Higgsfield. No video credits. Runs on Claude Sonnet.</p><button class="btn" data-buy>Get the skill</button><img src="img/hero_win.webp" alt=""></div><p class="legal"><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refunds.html">Refunds</a><br>Foldout by oldredmonk. An independent project, not affiliated with Anthropic or Higgsfield; Higgsfield is a trademark of its owner.</p></footer>
+<dialog aria-labelledby="dt"><h2 id="dt">This is a mockup</h2><p>Checkout isn't connected yet. This button will open the payment page.</p><button class="btn" data-close>Back to the page</button></dialog>
+<script src="gsap.min.js"></script><script src="main.js"></script></body></html>
