@@ -57,4 +57,4 @@ const bench=$('.bench'),ver=$('.verdict'),MSG={1:'the caption has too little con
 $$('.lab input').forEach(c=>c.onchange=()=>{const bad=$$('.lab input:checked').map(x=>x.value);bench.className='bench '+bad.map(x=>'f'+x).join(' ');ver.classList.toggle('bad',!!bad.length);ver.textContent=bad.length?`Stopped: ${bad.map(x=>MSG[x]).join(', ')}. Back to the table.`:'Passed. This scene can be shown.'});
 
 /* ---- mock checkout ---- */
-const dlg=$('dialog');$$('[data-buy]').forEach(b=>b.onclick=()=>dlg.showModal());$('[data-close]').onclick=()=>dlg.close();
+$$('[data-buy]').forEach(b=>b.onclick=()=>{location.href='https://buy.polar.sh/polar_cl_PklKzSb3jBqLsSDi3GAeMsrPmGBwGGGBfWqVA1GIimT'});$$('[data-quote]').forEach(b=>b.onclick=()=>{location.href='mailto:eastwaywork@gmail.com?subject=Foldout%20custom%20scene'});
