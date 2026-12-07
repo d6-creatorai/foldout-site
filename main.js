@@ -56,5 +56,9 @@ wb.onclick=()=>{const go=fin.paused;[fin,dr].forEach(v=>{if(go){delete v.dataset
 const bench=$('.bench'),ver=$('.verdict'),MSG={1:'the caption has too little contrast',2:'he is floating above the floor',3:'the cutout has a white edge'};
 $$('.lab input').forEach(c=>c.onchange=()=>{const bad=$$('.lab input:checked').map(x=>x.value);bench.className='bench '+bad.map(x=>'f'+x).join(' ');ver.classList.toggle('bad',!!bad.length);ver.textContent=bad.length?`Stopped: ${bad.map(x=>MSG[x]).join(', ')}. Back to the table.`:'Passed. This scene can be shown.'});
 
-/* ---- mock checkout ---- */
+/* ---- bottom buy bar: shown once the hero is gone, hidden at the price and the footer ---- */
+const bar=$('.buybar'),seen=new Set(),bo=new IntersectionObserver(es=>{es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));bar.classList.toggle('on',!seen.size)});
+$$('.stage,#buy,footer').forEach(e=>bo.observe(e));
+
+/* ---- checkout ---- */
 $$('[data-buy]').forEach(b=>b.onclick=()=>{location.href='https://buy.polar.sh/polar_cl_PklKzSb3jBqLsSDi3GAeMsrPmGBwGGGBfWqVA1GIimT'});$$('[data-quote]').forEach(b=>b.onclick=()=>{location.href='mailto:eastwaywork@gmail.com?subject=Foldout%20custom%20scene'});
