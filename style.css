@@ -92,6 +92,7 @@ h1{font-size:clamp(40px,min(5.2vw,9.4vh),88px)}
 .endnote{margin-top:22px;font-weight:650}
 .work .left{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);align-content:start}
 .work .big{grid-column:1/-1}
+.work .loops{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
 .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:calc(var(--gap)*1.6)}
 figure{margin:0}
 .clip{display:block;position:relative;width:100%;padding:0;border:0;background:#e9ebe7;cursor:pointer;overflow:hidden;color:var(--brick)}
@@ -199,7 +200,7 @@ dialog h2{font-size:30px}dialog p{margin:14px 0 24px}
   .steps{grid-template-columns:1fr 1fr}.others{columns:1}
   .end img{height:320px;right:0}.end .wrap{min-height:620px}
 }
-@media(max-width:480px){.work{grid-template-columns:1fr}.steps{grid-template-columns:1fr}dl div{grid-template-columns:1fr;gap:4px}dialog{padding:28px}.wipe{aspect-ratio:4/3}}
+@media(max-width:480px){.work{grid-template-columns:1fr}.work .loops{grid-template-columns:1fr}.steps{grid-template-columns:1fr}dl div{grid-template-columns:1fr;gap:4px}dialog{padding:28px}.wipe{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .price sup{font-size:.42em;vertical-align:.95em;margin-left:2px}
 .once{margin:10px 0 0;font-weight:650}
